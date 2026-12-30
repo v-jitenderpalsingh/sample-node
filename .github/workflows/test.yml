@@ -26,10 +26,3 @@ jobs:
           node --version
           npm --version
           npm ci
-
-      - name: Again setup node
-        uses: actions/setup-node@main
-        with:
-          node-version: '24'
-          cache: 'npm'
-          
